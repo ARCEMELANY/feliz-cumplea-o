@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🎉 Feliz Cumpleaños 🎉</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+            color: white;
+            text-align: center;
+            overflow: hidden;
+            /* evita barras de scroll */
+        }
+
+        header {
+            padding: 40px 20px;
+            background: rgba(0, 0, 0, 0.4);
+            font-size: 2.5em;
+            font-weight: bold;
+            animation: fadeIn 2s ease-in-out;
+            text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.6);
+            position: relative;
+            z-index: 2;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(-30px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        img {
+            margin: 30px auto;
+            border-radius: 20px;
+            border: 5px solid white;
+            width: 280px;
+            height: auto;
+            box-shadow: 0px 4px 20px rgba(0, 0, 0, 0.6);
+            transition: transform 0.4s;
+            position: relative;
+            z-index: 2;
+        }
+
+        img:hover {
+            transform: scale(1.1) rotate(2deg);
+        }
+
+        p {
+            font-size: 1.3em;
+            margin: 20px;
+            background: rgba(255, 255, 255, 0.2);
+            padding: 15px;
+            border-radius: 15px;
+            display: inline-block;
+            position: relative;
+            z-index: 2;
+        }
+
+        .confetti {
+            font-size: 2em;
+            animation: float 3s infinite;
+        }
+
+        @keyframes float {
+            0% {
+                transform: translateY(0);
+            }
+
+            50% {
+                transform: translateY(-15px);
+            }
+
+            100% {
+                transform: translateY(0);
+            }
+        }
+
+        button {
+            padding: 15px 30px;
+            margin: 20px;
+            font-size: 1em;
+            border: none;
+            border-radius: 30px;
+            background: white;
+            color: #e91e63;
+            cursor: pointer;
+            font-weight: bold;
+            box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.3);
+            transition: all 0.3s ease;
+            position: relative;
+            z-index: 2;
+        }
+
+        button:hover {
+            background: #e91e63;
+            color: white;
+            transform: scale(1.1);
+        }
+
+        footer {
+            margin-top: 40px;
+            padding: 15px;
+            background: rgba(0, 0, 0, 0.5);
+            font-size: 0.9em;
+            position: relative;
+            z-index: 2;
+        }
+
+        /* 🎈 Globos animados */
+        .balloon {
+            position: absolute;
+            bottom: -150px;
+            width: 60px;
+            height: 80px;
+            background: red;
+            border-radius: 50% 50% 50% 50%;
+            animation: rise 10s linear infinite;
+        }
+
+        .balloon::after {
+            content: '';
+            position: absolute;
+            width: 2px;
+            height: 40px;
+            background: white;
+            top: 80px;
+            left: 50%;
+            transform: translateX(-50%);
+        }
+
+        @keyframes rise {
+            0% {
+                transform: translateY(0) rotate(0deg);
+                opacity: 1;
+            }
+
+            100% {
+                transform: translateY(-120vh) rotate(20deg);
+                opacity: 0;
+            }
+        }
+
+        .balloon:nth-child(1) {
+            left: 10%;
+            background: #ff4d6d;
+            animation-duration: 8s;
+        }
+
+        .balloon:nth-child(2) {
+            left: 30%;
+            background: #ffd93d;
+            animation-duration: 11s;
+        }
+
+        .balloon:nth-child(3) {
+            left: 50%;
+            background: #6bcBef;
+            animation-duration: 9s;
+        }
+
+        .balloon:nth-child(4) {
+            left: 70%;
+            background: #8bc34a;
+            animation-duration: 10s;
+        }
+
+        .balloon:nth-child(5) {
+            left: 90%;
+            background: #ff9800;
+            animation-duration: 12s;
+        }
+    </style>
+</head>
+
+<body>
+    <!-- 🎈 Globos flotando -->
+    <div class="balloon"></div>
+    <div class="balloon"></div>
+    <div class="balloon"></div>
+    <div class="balloon"></div>
+    <div class="balloon"></div>
+
+    <header>
+        🎂✨ ¡Feliz cumpleaños Papa! Que este día esté lleno de alegría y sorpresas maravillosas. ✨🎂
+        ¡Felicidades al rey de la familia!
+    </header>
+
+    <main>
+        <p class="confetti">🎉🎈 Que este día esté lleno de alegría, amor y sorpresas 🎈🎉</p>
+        <br>
+        <img src="imagen/papa.jpg" alt="Foto de Julio Arce">
+
+        <div>
+            <button onclick="alert('🎁 ¡Te deseo lo mejor en tu día especial! 🥳')">Abrir Sorpresa</button>
+            <button onclick="document.body.style.background='linear-gradient(135deg, #a1c4fd, #c2e9fb)'">Cambiar
+                Fondo</button>
+        </div>
+    </main>
+
+    <footer>
+        🎂 Con mucho cariño tu hija Valeska, ¡Feliz Cumpleaños Papá! 🎂
+    </footer>
+</body>
+
+</html>
